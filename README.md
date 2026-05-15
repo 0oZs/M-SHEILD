@@ -23,7 +23,7 @@ pip install psutil PyQt6
 بعدها شغل الملف الأساسي:
 
 
-python z_shield.py
+python sim.py
 ملاحظة تقنية:
 الأداة تستخدم psutil عشان تجيب معلومات الـ Kernel والعمليات، وتعتمد على واجهة PyQt6 لضمان سرعة الاستجابة وشكل مودرن.
 
